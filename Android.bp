@@ -53,6 +53,10 @@ java_sdk_library {
         ":org.apache.http.legacy.sources",
         ":org.apache.http.legacy.android.sources",
     ],
+    libs: [
+        "framework-annotations-lib",
+        "android-api-legacy-annotations",
+    ],
     api_packages: [
         "android.net.compatibility",
         "android.net.http",
